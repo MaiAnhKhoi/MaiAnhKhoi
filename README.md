@@ -16,6 +16,7 @@
 ## 🙋 About Me
 
 - 🎓 Information Technology at **HCMC University of Technology and Education (HCMUTE)**, 2022 – 2026
+- 🗣️ English: **TOEIC Listening & Reading 630/990** (2026)
 - 💼 Software Developer at **AGO Import Export**, building internal systems: export order tracking, multichannel quotations, a lead finder, ERP and the company website
 - 🧠 Bringing AI into daily work: a shared **Claude Code** knowledge base that every department feeds and learns from
 - 🛒 Building and running **[K-Source](https://ksource.online)** on my own, a live marketplace for web templates
