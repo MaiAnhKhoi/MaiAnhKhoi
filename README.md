@@ -18,10 +18,10 @@
 - 🎓 Information Technology at **HCMC University of Technology and Education (HCMUTE)**, 2022 – 2026
 - 🗣️ English: **TOEIC Listening & Reading 630/990** (2026)
 - 💼 Software Developer at **AGO Import Export**, building internal systems: export order tracking, multichannel quotations, a lead finder, ERP and the company website
-- 🧠 Bringing AI into daily work: a shared **Claude Code** knowledge base that every department feeds and learns from
+- 🧠 Bringing AI into daily work: a shared knowledge base that every department feeds and learns from
 - 🛒 Building and running **[K-Source](https://ksource.online)** on my own, a live marketplace for web templates
 - ⚙️ I own systems end to end: frontend, backend, database, deployment and backups
-- 🤖 I use **Claude Code** and **Cursor** every day, and I still read and test everything before it ships
+- 🤖 I use AI coding tools such as **Cursor** every day, and I still read and test everything before it ships
 - 📫 Reach me at: **maianhkhoi04@gmail.com**
 
 ---
@@ -44,7 +44,7 @@
 ![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white) ![Caddy](https://img.shields.io/badge/Caddy-1F88C0?logo=caddy&logoColor=white) ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?logo=cloudflare&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?logo=githubactions&logoColor=white)
 
 ### AI Tools
-![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?logo=claude&logoColor=white) ![Cursor](https://img.shields.io/badge/Cursor-000000?logo=cursor&logoColor=white) ![ChatGPT](https://img.shields.io/badge/ChatGPT-74AA9C) ![Gemini](https://img.shields.io/badge/Gemini-8E75B2?logo=googlegemini&logoColor=white)
+![Cursor](https://img.shields.io/badge/Cursor-000000?logo=cursor&logoColor=white) ![ChatGPT](https://img.shields.io/badge/ChatGPT-74AA9C) ![Gemini](https://img.shields.io/badge/Gemini-8E75B2?logo=googlegemini&logoColor=white)
 
 ---
 
@@ -64,7 +64,7 @@
 | **Export Order Tracking** | One shared checklist for every export order across 6 departments (sales, accounting, production, QC, logistics, admin): role-based access, full audit history and automatic Zalo OA alerts when an order changes or the ETD is close. | Lead developer, frontend and backend (team of 2) | Next.js · Go · PostgreSQL · Zalo OA |
 | **Quotation & Messaging** | Manage quotations, templates and customers, send quotes over WhatsApp and Zalo, collect replies and notify the person in charge; background send worker and supplier price requests. | Built the NestJS backend; frontend with a teammate | NestJS · Prisma · PostgreSQL · Next.js · WhatsApp Cloud API |
 | **Google Maps Lead Finder** ([backend](https://github.com/MaiAnhKhoi/bot_craw_data_be) · [frontend](https://github.com/MaiAnhKhoi/bot_craw_data_fe)) | Searches Google Maps by keyword and collects company name, location, phone and website, scores whether each business is still operating, and exports to Excel. Runs 24/7 on an office machine with a job queue inside PostgreSQL. | Solo | FastAPI · Playwright · PostgreSQL · Next.js |
-| **company-brain** | Shared memory for Claude Code across departments: each department's Claude summarizes its sessions (sensitive data masked) into an inbox branch, and a central Claude distills them into knowledge and skills that every machine pulls. | Designed and built | Claude Code · Git · PowerShell |
+| **company-brain** | Shared memory for AI coding assistants across departments: each department's assistant summarizes its sessions (sensitive data masked) into an inbox branch, and a central assistant distills them into knowledge and skills that every machine pulls. | Designed and built | AI assistants · Git · PowerShell |
 | **[AGO Group Website](https://agogroup.vn)** 🟢 Live | Bilingual (Vietnamese / English) company website, SEO-ready, with a quote request form that goes to the sales team. | Solo | Next.js · Tailwind CSS |
 | **AGO ERP & QC App** | Company ERP for 3 business units (export, import, logistics), and a mobile web app for shipment QC with photo checklists and bilingual PDF reports. | Contributed frontend and backend features (team of 2) | Next.js · Spring Boot · Node.js · PostgreSQL |
 
